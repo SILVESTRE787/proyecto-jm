@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es">
 
@@ -6,70 +7,126 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Hamburguesería JM: hamburguesas, papas y mucho sabor.">
     <title>Hamburguesería JM</title>
-    <!-- Google Material Icons (the only external library, used for icons) -->
+
+    <!-- Material Icons -->
     <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+
+    <!-- Main stylesheet -->
     <link rel="stylesheet" href="css/main-styles.css">
 </head>
 
 <body>
+
+    <!-- Header -->
     <header class="site-header">
         <a class="logo" href="#top">
             <span class="material-icons" aria-hidden="true">lunch_dining</span>
             <span>Hamburguesería <strong>JM</strong></span>
         </a>
-        <nav class="main-nav">
+
+        <nav class="main-nav" aria-label="Navegación principal">
             <ul class="nav-list">
                 <li><a href="#about">Nosotros</a></li>
                 <li><a href="#menu">Carta</a></li>
                 <li><a href="#gallery">Galería</a></li>
+                <li><a href="#product-manager">Gestionar carta</a></li>
                 <li><a href="#contact">Contacto</a></li>
             </ul>
         </nav>
+
         <a class="button header-button" href="#contact">
-            <span class="material-icons" aria-hidden="true">call</span> Pide ya
+            <span class="material-icons" aria-hidden="true">call</span>
+            Pide ya
         </a>
     </header>
 
     <main id="top">
+
+        <!-- Hero -->
         <section class="hero">
             <div class="hero-text">
                 <h1>Hamburguesas con <span class="highlight">mucho sabor</span></h1>
-                <p class="hero-lead">Carne jugosa y salsas de la casa. Cómelas en el local o pídelas a domicilio.</p>
+
+                <p class="hero-lead">
+                    Carne jugosa y salsas de la casa.
+                    Cómelas en el local o pídelas a domicilio.
+                </p>
+
                 <div class="hero-actions">
                     <a class="button" href="#menu">Ver la carta</a>
                     <a class="button button-outline" href="#contact">Pedir a domicilio</a>
                 </div>
             </div>
+
             <div class="hero-image">
-                <img src="images/cheese-burger.jpg" alt="Hamburguesa doble con queso">
+                <img
+                    src="images/cheese-burger.jpg"
+                    alt="Hamburguesa doble con queso"
+                >
             </div>
         </section>
 
+        <!-- About -->
         <section class="section about" id="about">
-            <h2 class="section-title">Por qué <span class="highlight">JM</span></h2>
-            <p class="section-subtitle">Una hamburguesería de barrio pensada para disfrutar de una buena comida.</p>
+            <h2 class="section-title">
+                Por qué <span class="highlight">JM</span>
+            </h2>
+
+            <p class="section-subtitle">
+                Una hamburguesería de barrio pensada para disfrutar de una buena comida.
+            </p>
+
             <div class="cards">
                 <article class="card">
-                    <span class="material-icons card-icon" aria-hidden="true">local_fire_department</span>
+                    <span class="material-icons card-icon" aria-hidden="true">
+                        local_fire_department
+                    </span>
+
                     <h3>Hecho al momento</h3>
-                    <p>Cada pedido se prepara en el momento para que llegue calentito a tu mesa o a tu casa.</p>
+
+                    <p>
+                        Cada pedido se prepara en el momento para que llegue
+                        calentito a tu mesa o a tu casa.
+                    </p>
                 </article>
+
                 <article class="card">
-                    <span class="material-icons card-icon" aria-hidden="true">restaurant</span>
+                    <span class="material-icons card-icon" aria-hidden="true">
+                        restaurant
+                    </span>
+
                     <h3>Carta variada</h3>
-                    <p>Hamburguesas, papas, pollo y bocadillos para todos los gustos.</p>
+
+                    <p>
+                        Hamburguesas, papas, pollo y bocadillos para todos los gustos.
+                    </p>
                 </article>
+
                 <article class="card">
-                    <span class="material-icons card-icon" aria-hidden="true">delivery_dining</span>
+                    <span class="material-icons card-icon" aria-hidden="true">
+                        delivery_dining
+                    </span>
+
                     <h3>Servicio a domicilio</h3>
-                    <p>Pide desde casa y recibe tu comida donde estés, sin cocinar ni moverte.</p>
+
+                    <p>
+                        Pide desde casa y recibe tu comida donde estés,
+                        sin cocinar ni moverte.
+                    </p>
                 </article>
             </div>
         </section>
 
+        <!-- Menu -->
         <section class="section menu" id="menu">
-            <h2 class="section-title">Nuestra <span class="highlight">carta</span></h2>
-            <p class="section-subtitle">No sabía qué poner... lo cambiaré la próxima vez Tiburcio</p>
+            <h2 class="section-title">
+                Nuestra <span class="highlight">carta</span>
+            </h2>
+
+            <p class="section-subtitle">
+                Descubre nuestras hamburguesas y encuentra tu favorita.
+            </p>
+
             <div class="menu-layout">
                 <div class="table-wrapper">
                     <table class="menu-table">
@@ -80,27 +137,32 @@
                                 <th scope="col">Precio</th>
                             </tr>
                         </thead>
+
                         <tbody>
                             <tr>
                                 <td>Clásica</td>
                                 <td>Carne, queso, tomate y lechuga</td>
                                 <td>6,50 €</td>
                             </tr>
+
                             <tr>
                                 <td>Doble queso</td>
                                 <td>Doble carne y doble queso</td>
                                 <td>8,90 €</td>
                             </tr>
+
                             <tr>
                                 <td>Bacon barbacoa</td>
                                 <td>Carne, bacon, cebolla y salsa barbacoa</td>
                                 <td>8,50 €</td>
                             </tr>
+
                             <tr>
                                 <td>Pollo crujiente</td>
                                 <td>Pollo empanado, queso y lechuga</td>
                                 <td>7,50 €</td>
                             </tr>
+
                             <tr>
                                 <td>Vegetariana</td>
                                 <td>Burger vegetal, tomate y cebolla</td>
@@ -112,82 +174,151 @@
             </div>
         </section>
 
+        <!-- Product Manager -->
+        <section class="section product-manager" id="product-manager">
+            <div id="product-app"></div>
+        </section>
+
+        <!-- Gallery -->
         <section class="section gallery" id="gallery">
-            <h2 class="section-title">Nuestra <span class="highlight">galería</span></h2>
+            <h2 class="section-title">
+                Nuestra <span class="highlight">galería</span>
+            </h2>
+
             <div class="gallery-grid">
                 <figure class="gallery-item">
-                    <img src="images/classic-burger.jpg" alt="Hamburguesa clásica con lechuga y tomate">
+                    <img
+                        src="images/classic-burger.jpg"
+                        alt="Hamburguesa clásica con lechuga y tomate"
+                        loading="lazy"
+                    >
                     <figcaption>Clásica</figcaption>
                 </figure>
+
                 <figure class="gallery-item">
-                    <img src="images/cheese-burger.jpg" alt="Hamburguesa doble con queso">
+                    <img
+                        src="images/cheese-burger.jpg"
+                        alt="Hamburguesa doble con queso"
+                        loading="lazy"
+                    >
                     <figcaption>Doble queso</figcaption>
                 </figure>
+
                 <figure class="gallery-item">
-                    <img src="images/bacon-burger.jpg" alt="Hamburguesa con bacon y salsa de queso">
+                    <img
+                        src="images/bacon-burger.jpg"
+                        alt="Hamburguesa con bacon y salsa de queso"
+                        loading="lazy"
+                    >
                     <figcaption>Bacon</figcaption>
                 </figure>
+
                 <figure class="gallery-item">
-                    <img src="images/chicken-burger.jpg" alt="Hamburguesa de pollo crujiente">
+                    <img
+                        src="images/chicken-burger.jpg"
+                        alt="Hamburguesa de pollo crujiente"
+                        loading="lazy"
+                    >
                     <figcaption>Pollo crujiente</figcaption>
                 </figure>
+
                 <figure class="gallery-item">
-                    <img src="images/veggie-burger.jpg" alt="Hamburguesa con lechuga, tomate y queso">
+                    <img
+                        src="images/veggie-burger.jpg"
+                        alt="Hamburguesa vegetariana con tomate y queso"
+                        loading="lazy"
+                    >
                     <figcaption>Vegetariana</figcaption>
                 </figure>
+
                 <figure class="gallery-item">
-                    <img src="images/french-fries.jpg" alt="Plato de papas fritas">
+                    <img
+                        src="images/french-fries.jpg"
+                        alt="Plato de papas fritas"
+                        loading="lazy"
+                    >
                     <figcaption>Papas fritas</figcaption>
                 </figure>
+
                 <figure class="gallery-item">
-                    <img src="images/onion-rings.jpg" alt="Aros de cebolla rebozados">
+                    <img
+                        src="images/onion-rings.jpg"
+                        alt="Aros de cebolla rebozados"
+                        loading="lazy"
+                    >
                     <figcaption>Aros de cebolla</figcaption>
                 </figure>
+
                 <figure class="gallery-item">
-                    <img src="images/chicken-nuggets.jpg" alt="Nuggets de pollo con salsa">
+                    <img
+                        src="images/chicken-nuggets.jpg"
+                        alt="Nuggets de pollo con salsa"
+                        loading="lazy"
+                    >
                     <figcaption>Nuggets</figcaption>
                 </figure>
+
                 <figure class="gallery-item">
-                    <img src="images/milkshake.jpg" alt="Batido con nata y chocolate">
+                    <img
+                        src="images/milkshake.jpg"
+                        alt="Batido con nata y chocolate"
+                        loading="lazy"
+                    >
                     <figcaption>Batido</figcaption>
                 </figure>
             </div>
         </section>
 
+        <!-- Contact -->
         <section class="section contact" id="contact">
-            <h2 class="section-title">Contacto y <span class="highlight">horario</span></h2>
-            <p class="section-subtitle">Llámanos para hacer tu pedido.</p>
+            <h2 class="section-title">
+                Contacto y <span class="highlight">horario</span>
+            </h2>
+
+            <p class="section-subtitle">
+                Llámanos para hacer tu pedido.
+            </p>
+
             <div class="contact-layout">
+
                 <aside class="hours-box">
                     <h3>
-                        <span class="material-icons" aria-hidden="true">schedule</span> Horario
+                        <span class="material-icons" aria-hidden="true">schedule</span>
+                        Horario
                     </h3>
+
                     <table class="hours-table">
                         <tbody>
                             <tr>
                                 <th scope="row">Lunes</th>
                                 <td>18:45 – 23:00</td>
                             </tr>
+
                             <tr>
                                 <th scope="row">Martes</th>
                                 <td>Cerrado</td>
                             </tr>
+
                             <tr>
                                 <th scope="row">Miércoles</th>
                                 <td>Cerrado</td>
                             </tr>
+
                             <tr>
                                 <th scope="row">Jueves</th>
                                 <td>18:45 – 00:00</td>
                             </tr>
+
                             <tr>
                                 <th scope="row">Viernes</th>
                                 <td>18:45 – 01:00</td>
                             </tr>
+
                             <tr>
                                 <th scope="row">Sábado</th>
                                 <td>18:45 – 01:00</td>
                             </tr>
+
                             <tr>
                                 <th scope="row">Domingo</th>
                                 <td>18:45 – 00:00</td>
@@ -195,42 +326,61 @@
                         </tbody>
                     </table>
                 </aside>
+
                 <aside class="contact-box">
                     <h3>
-                        <span class="material-icons" aria-hidden="true">call</span> Teléfono
+                        <span class="material-icons" aria-hidden="true">call</span>
+                        Teléfono
                     </h3>
-                    <p><a href="tel:+34928335831">928 33 58 31</a></p>
+
+                    <p>
+                        <a href="tel:+34928335831">928 33 58 31</a>
+                    </p>
                 </aside>
+
             </div>
         </section>
+
     </main>
 
+    <!-- Footer -->
     <footer class="site-footer">
+
         <div class="footer-column">
             <a class="logo" href="#top">
                 <span class="material-icons" aria-hidden="true">lunch_dining</span>
                 <span>Hamburguesería <strong>JM</strong></span>
             </a>
         </div>
+
         <div class="footer-column">
             <h3>Enlaces</h3>
+
             <ul class="footer-list">
                 <li><a href="#about">Nosotros</a></li>
                 <li><a href="#menu">Carta</a></li>
                 <li><a href="#gallery">Galería</a></li>
+                <li><a href="#product-manager">Gestionar carta</a></li>
                 <li><a href="#contact">Contacto</a></li>
             </ul>
         </div>
+
         <div class="footer-column">
             <h3>Síguenos</h3>
+
             <ul class="social-list">
                 <li><a href="#">Instagram</a></li>
                 <li><a href="#">Facebook</a></li>
                 <li><a href="#">WhatsApp</a></li>
             </ul>
         </div>
-        <p class="copyright">2026 Hamburguesería JM</p>
-    </footer>
-</body>
 
+        <p class="copyright">2026 Hamburguesería JM</p>
+
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+
+</body>
 </html>
