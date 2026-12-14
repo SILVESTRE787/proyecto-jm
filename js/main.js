@@ -242,5 +242,3 @@ cancelButton.addEventListener("click", resetForm);
 // ===== Initialize =====
 saveProducts();
 renderProducts();
-
-// https://github.com/dartaxc-ux/ExamenJsCssHtml1 https://github.com/dartaxc-ux/ExamenJsCssHtml2
